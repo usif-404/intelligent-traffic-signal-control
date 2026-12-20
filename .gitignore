@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.zip
+~$*
+code/results/run_log.txt
